@@ -1,0 +1,52 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // User Input
+        Console.WriteLine("=== Food Court ===");
+
+        Console.Write("Enter Meal Name: ");
+        string mealName = Console.ReadLine();
+
+        Console.Write("Enter Price per Meal: ");
+        double pricePerMeal = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter Quantity: ");
+        int quantity = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Drink Price: ");
+        double drinkPrice = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter Number of Drinks: ");
+        int numberOfDrinks = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter First Letter of Table Zone: ");
+        char tableZoneLetter = Convert.ToChar(Console.ReadLine());
+
+        Console.Write("Is Combo Meal (true/false): ");
+        bool isComboMeal = Convert.ToBoolean(Console.ReadLine());
+
+        // Calculations
+        double mealCost = pricePerMeal * quantity;
+        double drinkCost = drinkPrice * numberOfDrinks;
+
+        double totalCost = mealCost;
+        totalCost += drinkCost;   // compound operator
+
+        // Output
+        Console.WriteLine("\n=== Order Summary ===");
+        Console.WriteLine("Meal Name: " + mealName);
+        Console.WriteLine("Price per Meal: " + pricePerMeal);
+        Console.WriteLine("Quantity: " + quantity);
+        Console.WriteLine("Drink Price: " + drinkPrice);
+        Console.WriteLine("Number of Drinks: " + numberOfDrinks);
+        Console.WriteLine("Table Zone Letter: " + tableZoneLetter);
+        Console.WriteLine("Combo Meal: " + isComboMeal);
+
+        Console.WriteLine("\nMeal Cost: " + mealCost);
+        Console.WriteLine("Drink Cost: " + drinkCost);
+        Console.WriteLine("Total Cost: " + totalCost);
+    }
+}
